@@ -125,8 +125,8 @@ checksum = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
 name = "font-conformance"
 version = "0.1.0"
 dependencies = [
- "font-model 0.1.0",
- "font-parse 0.1.0",
+ "font-model 0.1.1",
+ "font-parse 0.1.1",
  "font-shape",
  "read-fonts",
  "serde",
@@ -139,28 +139,18 @@ dependencies = [
 [[package]]
 name = "font-model"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a94f5268bc93883ef0e1aebc3f4d3ffe3e02208ef0a787952ac535ad70a35788"
 dependencies = [
- "font-parse 0.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "font-parse 0.1.0",
  "thiserror",
 ]
 
 [[package]]
 name = "font-model"
-version = "0.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a94f5268bc93883ef0e1aebc3f4d3ffe3e02208ef0a787952ac535ad70a35788"
+version = "0.1.1"
 dependencies = [
- "font-parse 0.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "thiserror",
-]
-
-[[package]]
-name = "font-parse"
-version = "0.1.0"
-dependencies = [
- "brotli-decompressor",
- "font-types 0.8.4",
- "miniz_oxide",
+ "font-parse 0.1.0",
  "thiserror",
 ]
 
@@ -175,10 +165,20 @@ dependencies = [
 ]
 
 [[package]]
-name = "font-shape"
-version = "0.1.0"
+name = "font-parse"
+version = "0.1.1"
 dependencies = [
- "font-model 0.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "brotli-decompressor",
+ "font-types 0.8.4",
+ "miniz_oxide",
+ "thiserror",
+]
+
+[[package]]
+name = "font-shape"
+version = "0.1.1"
+dependencies = [
+ "font-model 0.1.0",
  "libm",
  "thiserror",
 ]
