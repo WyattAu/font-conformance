@@ -6,6 +6,9 @@
 # and swap this hand-rolled workflow for the shared rust-kit.yml template if
 # the template covers the matrix. Until then this file is the canonical runner
 # for THIS repo.
+# CI-CORE C1 exception (declared 2026-12-13, ADR-0030): rust-kit does not
+# cover the attested hostile-corpus matrix; sibling path-dep ../font-parse
+# needs a multi-repo checkout. Revisit when the kit gains corpus inputs.
 
 name: conformance
 
